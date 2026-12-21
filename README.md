@@ -87,8 +87,8 @@ The screenshots currently show a 2026 reporting period. Confirm that the data is
 ** Shivam Sharma **  
 Aspiring Data Analyst
 
-- LinkedIn: [Add your LinkedIn URL]
-- GitHub: (https://github.com/shivamsharmasdr)
+- GitHub: https://github.com/shivamsharmasdr
+- LinkedIn: https://www.linkedin.com/in/shivam-sharma-data-analyst/
 
 ---
 
