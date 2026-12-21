@@ -10,7 +10,7 @@ This project transforms transactional sales data into an executive-level dashboa
 
 ### Dashboard preview
 
-![ABC Executive Sales & Profit Dashboard](assets/Dashboard.webp)
+![ABC Executive Sales & Profit Dashboard](Dashboard.png)
 
 ### Workbook structure
 
@@ -69,57 +69,13 @@ The following values are displayed in the current dashboard. Recheck them agains
 
 ```text
 abc-executive-sales-profit-dashboard/
-├── assets/
-│   ├── Dashboard.webp
-│   ├── Pivot_Tables.webp
-│   └── Raw_Data.png
-├── data/
-│   └── README.md
-├── ABC_Executive_Sales_Profit_Dashboard.xlsx
+├── Dashboard.png
+├── Pivot_Tables.png
 ├── README.md
+├── Raw_Data.png
+├── fitness product sales dashboard.xlsx
 └── .gitignore
 ```
-
-The workbook filename above is a suggested name. Rename the actual Excel workbook to match it, or update this README to use your real filename.
-
-## How to use the project
-
-1. Download or clone this repository.
-2. Open the `.xlsx` workbook in Microsoft Excel (desktop recommended).
-3. Open the `Dashboard` worksheet.
-4. Use the slicers on the right to filter by month, product category, sales channel, and customer type.
-5. Explore the `Pivot Table` worksheet to see the supporting aggregations.
-6. To update the analysis with new records, add data to the source Excel Table and refresh the PivotTables (use **Data → Refresh All**).
-
-Some Excel features, including slicers and PivotTable interactions, may not work fully in third-party spreadsheet viewers.
-
-## Data dictionary
-
-The visible source columns include:
-
-| Field | Description |
-|---|---|
-| ID | Transaction or order-record identifier |
-| Order Date | Date of the transaction |
-| Year / Quarter | Calendar reporting period |
-| Month Num / Month | Numeric and text month fields |
-| Region | Sales region |
-| Country | Country associated with the sale |
-| Sales Channel | Channel through which the sale was made |
-| Customer Type | Customer segment |
-| Product Category | Product category |
-| Product | Product name |
-| Units Sold | Quantity sold |
-| Unit Price | Selling price per unit |
-| Discount % | Discount percentage |
-| Unit Cost | Cost per unit |
-| Discount Amt | Discount amount |
-
-Add any additional fields from the complete workbook to this dictionary before publishing.
-
-## Business insights
-
-Use this section to document **verified** findings from the workbook. Good examples include the highest-performing channel, strongest month, leading product, and regional contribution. Avoid adding conclusions until the relevant PivotTables and filters have been checked.
 
 ## Data and privacy
 
@@ -127,22 +83,13 @@ The repository should contain only data you are permitted to share. If the workb
 
 The screenshots currently show a 2026 reporting period. Confirm that the data is synthetic or authorized for public release before uploading it.
 
-## Limitations and validation
-
-- Dashboard values are based on the current workbook state and should be refreshed before publication.
-- Validate that every PivotTable uses the intended measure and filter context.
-- In the supplied screenshots, the country PivotTable grand total appears inconsistent with the dashboard's total revenue. Confirm whether it is using a different measure or filter.
-- Confirm the definition and formula behind the 6.48% effective discount KPI; it does not equal total discount divided by total revenue.
-- Document the exact gross profit, revenue, and discount formulas used in the workbook.
-
 ## Author
 
-**Your Name**  
+** Shivam Sharma **  
 Aspiring Data Analyst
 
 - LinkedIn: [Add your LinkedIn URL]
 - GitHub: [Add your GitHub profile URL]
-- Portfolio: [Optional portfolio URL]
 
 ---
 
