@@ -73,8 +73,7 @@ abc-executive-sales-profit-dashboard/
 ├── Pivot_Tables.png
 ├── README.md
 ├── Raw_Data.png
-├── fitness product sales dashboard.xlsx
-└── .gitignore
+└── fitness product sales dashboard.xlsx
 ```
 
 ## Data and privacy
@@ -89,7 +88,7 @@ The screenshots currently show a 2026 reporting period. Confirm that the data is
 Aspiring Data Analyst
 
 - LinkedIn: [Add your LinkedIn URL]
-- GitHub: [Add your GitHub profile URL]
+- GitHub: (https://github.com/shivamsharmasdr)
 
 ---
 
