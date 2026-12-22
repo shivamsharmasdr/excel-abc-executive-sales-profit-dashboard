@@ -76,12 +76,6 @@ abc-executive-sales-profit-dashboard/
 └── fitness product sales dashboard.xlsx
 ```
 
-## Data and privacy
-
-The repository should contain only data you are permitted to share. If the workbook contains confidential, licensed, customer-identifiable, or employer-owned data, do not publish it publicly. Replace it with synthetic or anonymized sample data, or publish screenshots and a description without the raw workbook.
-
-The screenshots currently show a 2026 reporting period. Confirm that the data is synthetic or authorized for public release before uploading it.
-
 ## Author
 
 ** Shivam Sharma **  
